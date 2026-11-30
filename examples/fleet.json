@@ -1,0 +1,50 @@
+{
+  "prefer": [
+    "vps",
+    "tower",
+    "laptop",
+    "studio"
+  ],
+  "machines": {
+    "studio": {
+      "cpus": 8,
+      "os": "darwin",
+      "local": true,
+      "tags": [
+        "docker"
+      ]
+    },
+    "tower": {
+      "cpus": 16,
+      "os": "windows",
+      "ssh": "tower.example.com",
+      "setup_s": 15,
+      "gpu": true,
+      "vram_gb": 16,
+      "gpu_speedup": 0.2,
+      "tags": [
+        "docker",
+        "cuda"
+      ]
+    },
+    "vps": {
+      "cpus": 8,
+      "os": "linux",
+      "ssh": "vps.example.com",
+      "setup_s": 10,
+      "tags": [
+        "docker"
+      ]
+    },
+    "laptop": {
+      "cpus": 10,
+      "os": "darwin",
+      "ssh": "laptop.example.com",
+      "setup_s": 10,
+      "exclude_when": {
+        "on_battery": true
+      },
+      "status_file": "laptop-status.json"
+    }
+  }
+}

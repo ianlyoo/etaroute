@@ -1,0 +1,13 @@
+{
+  "tests/test_api.py": 48.0,
+  "tests/test_auth.py": 31.5,
+  "tests/test_billing.py": 44.2,
+  "tests/test_cli.py": 12.3,
+  "tests/test_db.py": 39.8,
+  "tests/test_export.py": 22.6,
+  "tests/test_import.py": 27.1,
+  "tests/test_models.py": 18.4,
+  "tests/test_search.py": 35.9,
+  "tests/test_utils.py": 4.2,
+  "tests/test_views.py": 16.0
+}
